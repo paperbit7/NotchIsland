@@ -2,6 +2,8 @@
 
 맥 노치를 다이나믹 아일랜드처럼 바꿔 Apple Music, YouTube, Spotify 를 조작하는 앱. macOS 14 이상.
 
+![NotchIsland 데모](docs/demo.gif)
+
 ## 쓰는 법
 
 - 재생 중: 노치 양옆에 앨범아트와 움직이는 막대가 뜬다.
@@ -24,3 +26,5 @@
 - `Player.swift`: 재생 상태, `Source.swift`: 브라우저 탭으로 서비스 판별
 - `Island.swift`: 크기와 상태 전환, `IslandView.swift`: 화면
 - `NOTCH_ISLAND_PIN=compact|peek|expanded|drawer` 로 실행하면 그 상태로 고정된다(화면 점검용).
+
+데모 영상: Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
